@@ -211,27 +211,10 @@ static void sha256_store_be32(unsigned char *dst, uint32_t value)
     dst[3] = (unsigned char)value;
 }
 
-/*
-400d7414 <sha256_transform>:
-400d7414:       004136          entry   a1, 32
-400d7417:       206220          or      a6, a2, a2
-400d741a:       207330          or      a7, a3, a3
-400d741d:       03eaa0          rsr.ccount      a10
-400d7420:       004ed5          call4   400d7910 <sha256_esp32_lx6_asm_sw>
-400d7423:       03eab0          rsr.ccount      a11
-400d7426:       c0dba0          sub     a13, a11, a10
-400d7429:       0acd            mov.n   a12, a10
-400d742b:       e516a1          l32r    a10, 400d0884 <_stext+0x864> (3f405a68 <_esysev_shdn_end+0x521c>)
-400d742e:       096be5          call8   400e0aec <printf>
-400d7431:       f01d            retw.n
-*/
-
 
 static void sha256_compress_ring(uint32_t state[8], const unsigned char block[64])
 {
-
-
-        uint32_t c1 = get_ccount();
+        //uint32_t c1 = get_ccount();
 
 #define _XTENSA_
 
@@ -241,7 +224,7 @@ static void sha256_compress_ring(uint32_t state[8], const unsigned char block[64
         sha256_compress_ring_sub(state, block);
 #endif
 
-        uint32_t c2 = get_ccount();
+        //uint32_t c2 = get_ccount();
 
         //printf("Taktzyklen: %ld\n", (signed long int) (c2-c1));
         //printf(">%x %x \n", (int)&state[0],(int)&block[0]);
