@@ -7,7 +7,7 @@
 #include <inttypes.h>
 #include <string.h>
 
-#include "bminer.h"
+#include "sha256.h"
 
 
 
