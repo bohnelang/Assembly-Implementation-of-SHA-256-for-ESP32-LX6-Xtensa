@@ -25,12 +25,16 @@ call8 and entry
 A00|A01|A02|A03|A04|A05|A06|A07|A08|A09|A10|A12|A13|A14|A15|A16|A17|A18|A19|A20|A21|A22|A23|A24|A25|A26|A27|A28|A29|A30|...|A60
 ---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+
 A00|A01|A02|A03|A04|A05|A06|A07|A08|A09|A10|A12|A13|A14|A15
+Paramter                                 v   v
 A00|A01|                               |A02|A03|A04|A05|A06|A07|A08|A09|A10|A12|A13|A14|A15
-
-and a second call4 creates this:
+Paramter                                                 v   v
+and a second call4 creates this:                         v   v
 A00|A01|                                               |A02|A03|A04|A05|A06|A07|A08|A09|A10|A12|A13|A14|A15
 
-the retw.n instruction shifts the frame back. 
+the retw.n instruction shifts the frame back.            v   v
+A00|A01|                               |A02|A03|A04|A05|A06|A07|A08|A09|A10|A12|A13|A14|A15
+Return value                             v   v
+A00|A01|A02|A03|A04|A05|A06|A07|A08|A09|A10|A12|A13|A14|A15
 
 ```
 In the function the parameter are in a02 and a03 register. Do the same with return values. Laod them to a2 and after the retw instrucntion fetch them from register a10.
