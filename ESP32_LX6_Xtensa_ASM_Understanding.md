@@ -71,18 +71,16 @@ The compiler will create a literal in the literal pool and will use l32r instruc
 l32r    a4, L_0xab1c5ed5
 ```
 3) Use the 12-bit value of nativ movi instrution: 0xab1c5ed5 ist a 32-bit value that can be split into 10-bit, 11-bit and 11-bit value:
-0xab1c5ed5 = ( (0x558<<21) | (0x38b<<11) | (0x6d5) ) All in all you need two register to laod value.
+0xab1c5ed5 = ( (0x558<<21) + (0x38b<<11) + (0x6d5) ) All in all you need two register to laod value.
 ```
-# 0xab1c5ed5 = ( (0x558<<21) | (0x38b<<11) | (0x6d5) )
-movi.n  a13, 0x6d5
-movi.n  a14, 0x38b
-slli    a14, a14, 11
-or      a13, a13, a14
-movi.n  a14, 0x558
-slli    a14, a14, 21
-or      a13, a13, a14
+# 0xab1c5ed5 = ( (0x558<<10+11) + (0x38b<<11) + (0x6d5) )
+movi    a2, 0x6d5        
+slli    a2, a2, 10      
+addi    a2, a2, 0x38b    
+slli    a2, a2, 11        
+addi    a2, a2, 0x558     
 ```
-The advantage of this 7 liner is that you do not wait for bus communication from memory. All instructions can run with 1 cycle each in pipeline and on qemu it is as fast as one l32r instruction
+The advantage of this 5 liner is that you do not wait for bus communication from memory. All instructions can run with 1 cycle each in pipeline and on qemu it is as fast as one l32r instruction
 
 ## Rotate with the Funnel Shifter
 The Funnel Shifter is a 64-bit shift with 32-bit operands and results,
@@ -95,7 +93,8 @@ ssai    16
 src     a13, a2, a2
 ```
 
-
+## Or instead of mov
+The compiler uses often the ``or`` instruction to move values from one register to another. ``or a3, a4, a4`` instrad of ``mov a3, a4``.
 
 
 
