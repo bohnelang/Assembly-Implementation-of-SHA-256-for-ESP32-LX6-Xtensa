@@ -24,23 +24,23 @@ Due to the fact that ESP32 Wroom contains only one FPU (for both CPUs) you can r
 Register usage:
 ```
 General-purpose register:
-A00: Return address
-A01: Stackpointer
+a00: Return address
+a01: Stackpointer
 
-A02: First paramter: *state and later  second variable a
-A03: Second paramter: *block  and later variable b
-A04: variable c
-A05: variable d
-A06: variable e
-A07: variable f
-A08: variable g
-A09: variable h
-A10: variable t1
-A11: variable t2
-A12: temporary variable temp1
-A13: temporary variable temp2
-A14: temporary variable temp3
-A15: temporary variable temp4
+a02: First paramter: *state and later  second variable a
+a03: Second paramter: *block  and later variable b
+a04: variable c
+a05: variable d
+a06: variable e
+a07: variable f
+a08: variable g
+a09: variable h
+a10: variable t1
+a11: variable t2
+a12: temporary variable temp1
+a13: temporary variable temp2
+a14: temporary variable temp3
+a15: temporary variable temp4
 
 Floating point register to store 32-bit w[0-15] ring shift buffer values:
 f00: w[00]
