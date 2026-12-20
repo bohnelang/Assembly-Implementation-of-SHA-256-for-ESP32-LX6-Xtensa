@@ -78,7 +78,7 @@ movi    a2, 0x6d5
 slli    a2, a2, 10      
 addi    a2, a2, 0x38b    
 slli    a2, a2, 11        
-addi    a2, a2, 0x558     
+addi    a2, a2, 0x6d5
 ```
 The advantage of this 5 liner is that you do not wait for bus communication from memory. All instructions can run with 1 cycle each in pipeline and on qemu it is as fast as one l32r instruction
 
