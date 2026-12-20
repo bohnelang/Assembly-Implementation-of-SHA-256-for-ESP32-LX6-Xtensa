@@ -60,7 +60,7 @@ The more 16-bit instructions you use the more commands can be load in instructio
 
 ## Loading 32-bit constant values to register
 Unfortunately you cannot load a 32-bit value directly with one command into a register. 
-E.g you want to load 0xab1c5ed5 to register a4 = ( (0x558<<21) | (0x38b<<11) | (0x6d5) )
+E.g you want to load 0xab1c5ed5 to register a4 = ( (0x558<<21) + (0x38b<<11) + (0x6d5) )
 
 You have three options:
 1) Use the movi instruction:
