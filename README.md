@@ -18,7 +18,7 @@ Although I love the Arduino IDE, I chose the Espressif environment for this proj
 
 In the QEMU emulation, the assembly implementation is 10% to 15% faster than the C implementation. The primary goal was to use as many registers as possible to avoid memory access. On the LX6 Xtensa, one can use 14 of the general-purpose registers; I also utilized 16 registers from the floating-point unit to store "w" values between rounds.
 
-Due to the fact that ESP32 Wroom contains only one FPU (for both CPUs) you can rund this code only on one CPU. 
+Due to the fact that ESP32 Wroom contains only one FPU (for both CPUs) you can run this code only on one CPU. 
 
 
 Register usage:
@@ -42,7 +42,7 @@ A13: temporary variable temp2
 A14: temporary variable temp3
 A15: temporary variable temp4
 
-Floating point register to store 32-bit w[] ring shift buffer values:
+Floating point register to store 32-bit w[0-15] ring shift buffer values:
 f00: w[00]
 f01: w[01]
 f02: w[02]
