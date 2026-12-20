@@ -12,7 +12,7 @@ The ESP32 features 16 visible 32-bit general-purpose registers and several speci
 
 The instruction set of the LX6 Xtensa [4, 5, 6] is very similar to those of early home computers from the nineties, such as the Motorola 68000 used in the Atari, Amiga, and early Macs.
 
-I will describe the details of the SHA-256 assembly implementation for the ESP32 Xtensa LX6 on a separate page.
+I will describe the details of the SHA-256 assembly implementation for the ESP32 Xtensa LX6 on a separate page https://github.com/bohnelang/Assembly-Implementation-of-SHA-256-for-ESP32-LX6-Xtensa/blob/main/ESP32_LX6_Xtensa_ASM_Understanding.md.
 
 Although I love the Arduino IDE, I chose the Espressif environment for this project because it includes an ESP32 emulation based on QEMU in combination with the GDB debugger [8]. Furthermore, it comes with a disassembler.
 
