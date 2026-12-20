@@ -4450,9 +4450,6 @@ s32i.n  a10, a15, 24
 l32i.n  a10, a15, 28
 add     a10, a10, a9
 s32i.n  a10, a15, 28
-
-retw.n
-
 )ASM_CODE"
     : [state_ptr] "+&r" (reg_ptr1),
       [block_ptr] "+&r" (reg_ptr2)
