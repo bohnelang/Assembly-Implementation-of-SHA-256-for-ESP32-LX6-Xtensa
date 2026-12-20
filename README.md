@@ -27,8 +27,8 @@ General-purpose register:
 A00: Return address
 A01: Stackpointer
 
-A02: First paramter one state, second variable a
-A03: First paramter two block, second variable b
+A02: First paramter: *state and later  second variable a
+A03: Second paramter: *block  and later variable b
 A04: variable c
 A05: variable d
 A06: variable e
