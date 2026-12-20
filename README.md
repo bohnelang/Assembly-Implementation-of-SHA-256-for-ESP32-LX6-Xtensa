@@ -21,6 +21,47 @@ In the QEMU emulation, the assembly implementation is 10% to 15% faster than the
 Due to the fact that ESP32 Wroom contains only one FPU (for both CPUs) you can rund this code only on one CPU. 
 
 
+Register usage:
+```
+General-purpose register:
+A00: Return address
+A01: Stackpointer
+
+A02: First paramter one state, second variable a
+A03: First paramter two block, second variable b
+A04: variable c
+A05: variable d
+A06: variable e
+A07: variable f
+A08: variable g
+A09: variable h
+A10: variable t1
+A11: variable t2
+A12: temporary variable temp1
+A13: temporary variable temp2
+A14: temporary variable temp3
+A15: temporary variable temp4
+
+Floating point register to store 32-bit values:
+f00: w[00]
+f01: w[01]
+f02: w[02]
+f03: w[03]
+f04: w[04]
+f05: w[05]
+f06: w[06]
+f07: w[07]
+f08: w[08]
+f09: w[09]
+f10: w[10]
+f11: w[11]
+f12: w[12]
+f13: w[13]
+f14: w[14]
+f15: w[15]
+```
+
+
 [1] https://github.com/guerote/BitsyMiner
 
 [2] https://lucidar.me/en/dev-c-cpp/sha-256-in-c-cpp/
