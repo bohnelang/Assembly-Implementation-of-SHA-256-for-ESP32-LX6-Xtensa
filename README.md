@@ -42,7 +42,7 @@ A13: temporary variable temp2
 A14: temporary variable temp3
 A15: temporary variable temp4
 
-Floating point register to store 32-bit values:
+Floating point register to store 32-bit w[] ring shift buffer values:
 f00: w[00]
 f01: w[01]
 f02: w[02]
