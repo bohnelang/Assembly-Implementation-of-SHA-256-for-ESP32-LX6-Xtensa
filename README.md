@@ -21,11 +21,17 @@ In the QEMU emulation, the assembly implementation is 10% to 15% faster than the
 
 
 [1] https://github.com/guerote/BitsyMiner
+
 [2] https://lucidar.me/en/dev-c-cpp/sha-256-in-c-cpp/
+
 [3] https://asmonite.com/de/instr-xtensa.html
 
 [4] https://users.utcluj.ro/~rdanescu/dmp_c10.pdf
+
 [5] https://www.cadence.com/content/dam/cadence-www/global/en_US/documents/tools/silicon-[6] solutions/compute-ip/isa-summary.pdf
+
 [6] https://www.tme.eu/Document/b1ecc6f2da6e49ce6542a7fbedcc5775/esp32_technical_reference_manual_en.pdf&ved=2ahUKEwiopouy2-GYAxVjdzAJHb8EMO4QFnoECDIQAQ&usg=AOvVaw2Q5m4aJ-HuTpKxavmNRrnd
+
 [7] https://www.espressif.com/
+
 [8] https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-guides/tools/qemu.html
