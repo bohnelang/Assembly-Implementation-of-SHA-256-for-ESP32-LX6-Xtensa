@@ -18,6 +18,7 @@ Although I love the Arduino IDE, I chose the Espressif environment for this proj
 
 In the QEMU emulation, the assembly implementation is 10% to 15% faster than the C implementation. The primary goal was to use as many registers as possible to avoid memory access. On the LX6 Xtensa, one can use 14 of the general-purpose registers; I also utilized 16 registers from the floating-point unit to store "w" values between rounds.
 
+Due to the fact that ESP32 Wroom contains only one FPU (for both CPUs) you can rund this code only on one CPU. 
 
 
 [1] https://github.com/guerote/BitsyMiner
