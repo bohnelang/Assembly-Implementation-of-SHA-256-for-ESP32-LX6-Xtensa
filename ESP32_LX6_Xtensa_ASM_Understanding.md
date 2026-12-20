@@ -60,6 +60,7 @@ You have three options:
 movi a4, 0xab1c5ed5
 ```
 The compiler will create a literal in the literal pool and will use l32r instruction instead
+
 2) Create a literal pool with literals and use l32r
 ```
 .section .text
