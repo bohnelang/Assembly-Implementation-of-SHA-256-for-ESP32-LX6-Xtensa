@@ -1,4 +1,4 @@
-# Assembly-Implementation-of-SHA-256-for-ESP32-LX6-Xtensa
+# Assembly Implementation of SHA-256 for ESP32 LX6 Xtensa
 
 This is a pure assembly implementation of the SHA-256 algorithm for the ESP32 LX6 Xtensa CPU (such as the ESP32-WROOM).
 
