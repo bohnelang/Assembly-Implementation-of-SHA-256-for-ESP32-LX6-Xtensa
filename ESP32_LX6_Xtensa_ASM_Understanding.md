@@ -71,6 +71,7 @@ The compiler will create a literal in the literal pool and will use l32r instruc
 
 2) Create a literal pool with literals and use l32r
 ```
+.section .iram1, "ax"
 .section .text
 .align 4
 .literal_position
