@@ -988,10 +988,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f9
 xor     a13, a13, a14
-rfr     a14, f9
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f0, a12
 
 movi    a13, 0x724
@@ -1060,10 +1060,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f10
 xor     a13, a13, a14
-rfr     a14, f10
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f1, a12
 
 movi    a13, 0x77c
@@ -1132,10 +1132,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f11
 xor     a13, a13, a14
-rfr     a14, f11
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f2, a12
 
 movi    a13, 0x7e
@@ -1204,10 +1204,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f12
 xor     a13, a13, a14
-rfr     a14, f12
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f3, a12
 
 movi    a13, 0x120
@@ -1276,10 +1276,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f13
 xor     a13, a13, a14
-rfr     a14, f13
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f4, a12
 
 movi    a13, 0x16e
@@ -1348,10 +1348,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f14
 xor     a13, a13, a14
-rfr     a14, f14
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f5, a12
 
 movi    a13, 0x252
@@ -1420,10 +1420,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f15
 xor     a13, a13, a14
-rfr     a14, f15
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f6, a12
 
 movi    a13, 0x2e4
@@ -1492,10 +1492,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f0
 xor     a13, a13, a14
-rfr     a14, f0
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f7, a12
 
 movi    a13, 0x3b6
@@ -1564,10 +1564,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f1
 xor     a13, a13, a14
-rfr     a14, f1
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f8, a12
 
 movi    a13, 0x4c0
@@ -1636,10 +1636,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f2
 xor     a13, a13, a14
-rfr     a14, f2
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f9, a12
 
 movi    a13, 0x540
@@ -1708,10 +1708,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f3
 xor     a13, a13, a14
-rfr     a14, f3
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f10, a12
 
 movi    a13, 0x580
@@ -1780,10 +1780,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f4
 xor     a13, a13, a14
-rfr     a14, f4
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f11, a12
 
 movi    a13, 0x5fa
@@ -1852,10 +1852,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f5
 xor     a13, a13, a14
-rfr     a14, f5
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f12, a12
 
 movi    a13, 0x636
@@ -1924,10 +1924,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f6
 xor     a13, a13, a14
-rfr     a14, f6
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f13, a12
 
 movi    a13, 0x6ac
@@ -1996,10 +1996,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f7
 xor     a13, a13, a14
-rfr     a14, f7
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f14, a12
 
 movi    a13, 0x36
@@ -2068,10 +2068,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f8
 xor     a13, a13, a14
-rfr     a14, f8
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f15, a12
 
 movi    a13, 0xa0
@@ -2140,10 +2140,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f9
 xor     a13, a13, a14
-rfr     a14, f9
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f0, a12
 
 movi    a13, 0x13c
@@ -2212,10 +2212,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f10
 xor     a13, a13, a14
-rfr     a14, f10
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f1, a12
 
 movi    a13, 0x170
@@ -2284,10 +2284,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f11
 xor     a13, a13, a14
-rfr     a14, f11
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f2, a12
 
 movi    a13, 0x268
@@ -2356,10 +2356,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f12
 xor     a13, a13, a14
-rfr     a14, f12
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f3, a12
 
 movi    a13, 0x298
@@ -2428,10 +2428,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f13
 xor     a13, a13, a14
-rfr     a14, f13
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f4, a12
 
 movi    a13, 0x328
@@ -2500,10 +2500,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f14
 xor     a13, a13, a14
-rfr     a14, f14
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f5, a12
 
 movi    a13, 0x3b2
@@ -2572,10 +2572,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f15
 xor     a13, a13, a14
-rfr     a14, f15
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f6, a12
 
 movi    a13, 0x40e
@@ -2644,10 +2644,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f0
 xor     a13, a13, a14
-rfr     a14, f0
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f7, a12
 
 movi    a13, 0x492
@@ -2716,10 +2716,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f1
 xor     a13, a13, a14
-rfr     a14, f1
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f8, a12
 
 movi    a13, 0x514
@@ -2788,10 +2788,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f2
 xor     a13, a13, a14
-rfr     a14, f2
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f9, a12
 
 movi    a13, 0x540
@@ -2860,10 +2860,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f3
 xor     a13, a13, a14
-rfr     a14, f3
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f10, a12
 
 movi    a13, 0x612
@@ -2932,10 +2932,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f4
 xor     a13, a13, a14
-rfr     a14, f4
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f11, a12
 
 movi    a13, 0x63a
@@ -3004,10 +3004,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f5
 xor     a13, a13, a14
-rfr     a14, f5
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f12, a12
 
 movi    a13, 0x68c
@@ -3076,10 +3076,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f6
 xor     a13, a13, a14
-rfr     a14, f6
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f13, a12
 
 movi    a13, 0x6b4
@@ -3148,10 +3148,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f7
 xor     a13, a13, a14
-rfr     a14, f7
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f14, a12
 
 movi    a13, 0x7a0
@@ -3220,10 +3220,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f8
 xor     a13, a13, a14
-rfr     a14, f8
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f15, a12
 
 movi    a13, 0x82
@@ -3292,10 +3292,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f9
 xor     a13, a13, a14
-rfr     a14, f9
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f0, a12
 
 movi    a13, 0xcc
@@ -3364,10 +3364,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f10
 xor     a13, a13, a14
-rfr     a14, f10
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f1, a12
 
 movi    a13, 0xf0
@@ -3436,10 +3436,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f11
 xor     a13, a13, a14
-rfr     a14, f11
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f2, a12
 
 movi    a13, 0x13a
@@ -3508,10 +3508,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f12
 xor     a13, a13, a14
-rfr     a14, f12
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f3, a12
 
 movi    a13, 0x1a4
@@ -3580,10 +3580,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f13
 xor     a13, a13, a14
-rfr     a14, f13
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f4, a12
 
 movi    a13, 0x1c8
@@ -3652,10 +3652,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f14
 xor     a13, a13, a14
-rfr     a14, f14
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f5, a12
 
 movi    a13, 0x276
@@ -3724,10 +3724,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f15
 xor     a13, a13, a14
-rfr     a14, f15
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f6, a12
 
 movi    a13, 0x2dc
@@ -3796,10 +3796,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f0
 xor     a13, a13, a14
-rfr     a14, f0
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f7, a12
 
 movi    a13, 0x340
@@ -3868,10 +3868,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f1
 xor     a13, a13, a14
-rfr     a14, f1
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f8, a12
 
 movi    a13, 0x3a4
@@ -3940,10 +3940,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f2
 xor     a13, a13, a14
-rfr     a14, f2
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f9, a12
 
 movi    a13, 0x3c4
@@ -4012,10 +4012,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f3
 xor     a13, a13, a14
-rfr     a14, f3
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f10, a12
 
 movi    a13, 0x426
@@ -4084,10 +4084,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f4
 xor     a13, a13, a14
-rfr     a14, f4
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f11, a12
 
 movi    a13, 0x466
@@ -4156,10 +4156,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f5
 xor     a13, a13, a14
-rfr     a14, f5
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f12, a12
 
 movi    a13, 0x484
@@ -4228,10 +4228,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f6
 xor     a13, a13, a14
-rfr     a14, f6
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f13, a12
 
 movi    a13, 0x522
@@ -4300,10 +4300,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f7
 xor     a13, a13, a14
-rfr     a14, f7
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f14, a12
 
 movi    a13, 0x5f6
@@ -4372,10 +4372,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f8
 xor     a13, a13, a14
-rfr     a14, f8
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f15, a12
 
 movi    a13, 0x632
@@ -4424,6 +4424,7 @@ mov.n   a5, a4
 mov.n   a4, a3
 mov.n   a3, a2
 add.n   a2, a10, a11
+
 
 l32i.n  a15, %[state_mem]
 l32i.n  a10, a15, 0
