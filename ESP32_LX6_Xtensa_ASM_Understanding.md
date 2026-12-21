@@ -122,7 +122,7 @@ src     a13, a2, a2
 The compiler uses often the ``or`` instruction to move values from one register to another. ``or a3, a4, a4`` instrad of ``mov a3, a4``.
 
 ## Avoid rfr and use the value in next instruction
-Reading from rfr can cause a pipline stall if used in next line. Thus if you can, resort code.
+Reading from rfr can cause a pipline stall if register is used in next line. Thus if you can, resort code.
 ```
 Good:
 # R1(7) (w[7] = w[7] + w[0] + (RROT(w[8],7) ^ (RROT(w[8],18) ^ (w[8] >> 3))) + (RROT(w[5],17) ^ RROT(w[5],19) ^ (w[5] >> 10)))
