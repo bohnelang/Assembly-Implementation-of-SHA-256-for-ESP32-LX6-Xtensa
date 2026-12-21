@@ -46,10 +46,12 @@ This is an example of a 16-bit instruction. This is indicated by the .n
 ``
 668a            add.n   a6, a6, a8
 ``
-This is an example of a 14-bit instruction:
+
+This is an example of a 24-bit instruction:
 ``
 166142          s32i    a4, a1, 88
 ``
+
 When disasembling binary code this comes clear:
 ```
 400d7267:       109bc0          and     a9, a11, a12
