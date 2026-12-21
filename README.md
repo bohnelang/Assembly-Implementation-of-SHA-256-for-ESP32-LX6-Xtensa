@@ -61,7 +61,7 @@ f14: w[14]
 f15: w[15]
 ```
 
-This was the algorithm I use for assembly implementation. This Code itself do has a poor performance in C - although it is a goog design plan for assembly implementation:
+This was the algorithm I use for assembly implementation. This code itself do has a poor performance in C - although it is a good design plan for assembly implementation:
 ```
 inline static uint32_t sha256_rotr32(uint32_t value, unsigned int bits) { return (value >> bits) | (value << (32U - bits)); }
 
