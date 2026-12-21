@@ -2,7 +2,7 @@
 
 This is a pure assembly implementation of the SHA-256 algorithm for the ESP32 LX6 Xtensa CPU (such as the ESP32-WROOM).
 
-The SHA-256 algorithm implementation was taken for BitsyMiner [1] but should be compatible with other projects. I have provided both a C-inline version and a pure external version; the external version includes detailed comments within the source code.
+The SHA-256 algorithm implementation was taken for BitsyMiner [1] but should be compatible with other projects. I can provid a C-inline version and a pure external assemply version; the external version includes detailed comments within the source code.
 
 The original BitsyMiner SHA-256 implementation is excellent and very fast. Good work!
 
