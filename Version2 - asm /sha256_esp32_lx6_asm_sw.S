@@ -1091,10 +1091,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f9
 xor     a13, a13, a14
-rfr     a14, f9
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f0, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0xe49b69c1 + w[0];
@@ -1170,10 +1170,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f10
 xor     a13, a13, a14
-rfr     a14, f10
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f1, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0xefbe4786 + w[1];
@@ -1249,10 +1249,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f11
 xor     a13, a13, a14
-rfr     a14, f11
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f2, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0x0fc19dc6 + w[2];
@@ -1328,10 +1328,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f12
 xor     a13, a13, a14
-rfr     a14, f12
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f3, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0x240ca1cc + w[3];
@@ -1407,10 +1407,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f13
 xor     a13, a13, a14
-rfr     a14, f13
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f4, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0x2de92c6f + w[4];
@@ -1486,10 +1486,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f14
 xor     a13, a13, a14
-rfr     a14, f14
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f5, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0x4a7484aa + w[5];
@@ -1565,10 +1565,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f15
 xor     a13, a13, a14
-rfr     a14, f15
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f6, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0x5cb0a9dc + w[6];
@@ -1644,10 +1644,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f0
 xor     a13, a13, a14
-rfr     a14, f0
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f7, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0x76f988da + w[7];
@@ -1723,10 +1723,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f1
 xor     a13, a13, a14
-rfr     a14, f1
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f8, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0x983e5152 + w[8];
@@ -1802,10 +1802,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f2
 xor     a13, a13, a14
-rfr     a14, f2
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f9, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0xa831c66d + w[9];
@@ -1881,10 +1881,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f3
 xor     a13, a13, a14
-rfr     a14, f3
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f10, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0xb00327c8 + w[10];
@@ -1960,10 +1960,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f4
 xor     a13, a13, a14
-rfr     a14, f4
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f11, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0xbf597fc7 + w[11];
@@ -2039,10 +2039,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f5
 xor     a13, a13, a14
-rfr     a14, f5
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f12, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0xc6e00bf3 + w[12];
@@ -2118,10 +2118,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f6
 xor     a13, a13, a14
-rfr     a14, f6
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f13, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0xd5a79147 + w[13];
@@ -2197,10 +2197,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f7
 xor     a13, a13, a14
-rfr     a14, f7
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f14, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0x06ca6351 + w[14];
@@ -2276,10 +2276,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f8
 xor     a13, a13, a14
-rfr     a14, f8
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f15, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0x14292967 + w[15];
@@ -2355,10 +2355,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f9
 xor     a13, a13, a14
-rfr     a14, f9
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f0, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0x27b70a85 + w[0];
@@ -2434,10 +2434,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f10
 xor     a13, a13, a14
-rfr     a14, f10
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f1, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0x2e1b2138 + w[1];
@@ -2513,10 +2513,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f11
 xor     a13, a13, a14
-rfr     a14, f11
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f2, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0x4d2c6dfc + w[2];
@@ -2592,10 +2592,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f12
 xor     a13, a13, a14
-rfr     a14, f12
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f3, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0x53380d13 + w[3];
@@ -2671,10 +2671,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f13
 xor     a13, a13, a14
-rfr     a14, f13
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f4, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0x650a7354 + w[4];
@@ -2750,10 +2750,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f14
 xor     a13, a13, a14
-rfr     a14, f14
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f5, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0x766a0abb + w[5];
@@ -2829,10 +2829,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f15
 xor     a13, a13, a14
-rfr     a14, f15
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f6, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0x81c2c92e + w[6];
@@ -2908,10 +2908,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f0
 xor     a13, a13, a14
-rfr     a14, f0
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f7, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0x92722c85 + w[7];
@@ -2987,10 +2987,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f1
 xor     a13, a13, a14
-rfr     a14, f1
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f8, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0xa2bfe8a1 + w[8];
@@ -3066,10 +3066,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f2
 xor     a13, a13, a14
-rfr     a14, f2
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f9, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0xa81a664b + w[9];
@@ -3145,10 +3145,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f3
 xor     a13, a13, a14
-rfr     a14, f3
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f10, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0xc24b8b70 + w[10];
@@ -3224,10 +3224,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f4
 xor     a13, a13, a14
-rfr     a14, f4
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f11, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0xc76c51a3 + w[11];
@@ -3303,10 +3303,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f5
 xor     a13, a13, a14
-rfr     a14, f5
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f12, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0xd192e819 + w[12];
@@ -3382,10 +3382,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f6
 xor     a13, a13, a14
-rfr     a14, f6
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f13, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0xd6990624 + w[13];
@@ -3461,10 +3461,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f7
 xor     a13, a13, a14
-rfr     a14, f7
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f14, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0xf40e3585 + w[14];
@@ -3540,10 +3540,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f8
 xor     a13, a13, a14
-rfr     a14, f8
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f15, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0x106aa070 + w[15];
@@ -3619,10 +3619,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f9
 xor     a13, a13, a14
-rfr     a14, f9
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f0, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0x19a4c116 + w[0];
@@ -3698,10 +3698,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f10
 xor     a13, a13, a14
-rfr     a14, f10
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f1, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0x1e376c08 + w[1];
@@ -3777,10 +3777,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f11
 xor     a13, a13, a14
-rfr     a14, f11
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f2, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0x2748774c + w[2];
@@ -3856,10 +3856,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f12
 xor     a13, a13, a14
-rfr     a14, f12
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f3, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0x34b0bcb5 + w[3];
@@ -3935,10 +3935,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f13
 xor     a13, a13, a14
-rfr     a14, f13
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f4, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0x391c0cb3 + w[4];
@@ -4014,10 +4014,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f14
 xor     a13, a13, a14
-rfr     a14, f14
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f5, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0x4ed8aa4a + w[5];
@@ -4093,10 +4093,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f15
 xor     a13, a13, a14
-rfr     a14, f15
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f6, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0x5b9cca4f + w[6];
@@ -4172,10 +4172,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f0
 xor     a13, a13, a14
-rfr     a14, f0
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f7, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0x682e6ff3 + w[7];
@@ -4251,10 +4251,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f1
 xor     a13, a13, a14
-rfr     a14, f1
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f8, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0x748f82ee + w[8];
@@ -4330,10 +4330,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f2
 xor     a13, a13, a14
-rfr     a14, f2
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f9, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0x78a5636f + w[9];
@@ -4409,10 +4409,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f3
 xor     a13, a13, a14
-rfr     a14, f3
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f10, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0x84c87814 + w[10];
@@ -4488,10 +4488,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f4
 xor     a13, a13, a14
-rfr     a14, f4
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f11, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0x8cc70208 + w[11];
@@ -4567,10 +4567,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f5
 xor     a13, a13, a14
-rfr     a14, f5
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f12, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0x90befffa + w[12];
@@ -4646,10 +4646,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f6
 xor     a13, a13, a14
-rfr     a14, f6
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f13, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0xa4506ceb + w[13];
@@ -4725,10 +4725,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f7
 xor     a13, a13, a14
-rfr     a14, f7
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f14, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0xbef9a3f7 + w[14];
@@ -4804,10 +4804,10 @@ ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f8
 xor     a13, a13, a14
-rfr     a14, f8
 add.n   a12, a12, a13
-add.n   a12, a12, a14
+add.n   a12, a12, a15
 wfr     f15, a12
 
 # t1 = h + ( rotr32(e, 6) ^ rotr32(e, 11) ^ rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + 0xc67178f2 + w[15];
@@ -4889,3 +4889,16 @@ s32i.n  a10, a15, 24
 l32i.n  a10, a15, 28
 add     a10, a10, a9
 s32i.n  a10, a15, 28
+
+
+# Restore register A2 to A9 from stack
+l32i.n  a2,  a1, +XT_STK_A2
+l32i.n  a3,  a1, +XT_STK_A3
+l32i.n  a4,  a1, +XT_STK_A4
+l32i.n  a5,  a1, +XT_STK_A5
+l32i.n  a6,  a1, +XT_STK_A6
+l32i.n  a7,  a1, +XT_STK_A7
+l32i.n  a8,  a1, +XT_STK_A8
+l32i.n  a9,  a1, +XT_STK_A9
+
+retw.n
