@@ -61,6 +61,57 @@ f14: w[14]
 f15: w[15]
 ```
 
+This was the algorithm I use for assembly implementation. This Code itself do has a poor performance in C - although it is a goog design plan for assembly implementation:
+```
+#define RX(t) w[t & 15U] = w[t & 15U] +  w[(t -  7U) & 15U] + (sha256_rotr32(w[(t - 15U) & 15U], 7) ^ sha256_rotr32(w[(t - 15U) & 15U], 18) ^ (w[(t - 15U) & 15U] >> 3))   +  (sha256_rotr32( w[(t -  2U) & 15U], 17) ^ sha256_rotr32( w[(t -  2U) & 15U], 19) ^ ( w[(t -  2U) & 15U] >> 10));
+
+inline static uint32_t sha256_rotr32(uint32_t value, unsigned int bits) { return (value >> bits) | (value << (32U - bits)); }
+
+static void sha256_compress_ring_sub(uint32_t state[8], const unsigned char block[64])
+{
+    uint32_t w[16];
+    uint32_t a, b, c, d, e, f, g, h;
+    uint32_t t1, t2;
+    unsigned int t;
+
+    for (t = 0; t < 16; ++t) {
+        const unsigned int j = t * 4U;
+        w[t] = ((uint32_t)block[j] << 24) | ((uint32_t)block[j + 1U] << 16) | ((uint32_t)block[j + 2U] << 8) | (uint32_t)block[j + 3U];
+    }
+
+    a = state[0];
+    b = state[1];
+    c = state[2];
+    d = state[3];
+    e = state[4];
+    f = state[5];
+    g = state[6];
+    h = state[7];
+
+    for (t = 0; t < 64; ++t) {
+        if (t >= 16U) { RX(t); }
+        t1 = h + ( sha256_rotr32(e, 6) ^ sha256_rotr32(e, 11) ^ sha256_rotr32(e, 25) ) + ( (e & f) ^ ((~e) & g) ) + k[t] + w[(t & 15U)];
+        t2 = (sha256_rotr32(a, 2) ^ sha256_rotr32(a, 13) ^ sha256_rotr32(a, 22)) + ((a & b) ^ (a & c) ^ (b & c));
+        h = g;
+        g = f;
+        f = e;
+        e = d + t1;
+        d = c;
+        c = b;
+        b = a;
+        a = t1 + t2;
+    }
+    
+    state[0] += a;
+    state[1] += b;
+    state[2] += c;
+    state[3] += d;
+    state[4] += e;
+    state[5] += f;
+    state[6] += g;
+    state[7] += h;
+}
+```
 
 [1] https://github.com/guerote/BitsyMiner
 
