@@ -129,18 +129,18 @@ Good:
 rfr     a12, f7         <<
 rfr     a13, f0        <<<< 
 add.n   a12, a12, a13  <<<<
-rfr     a13, f8
+rfr     a13, f8        <<<<
 ssai    7
-src     a14, a13, a13
+src     a14, a13, a13  <<<<
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
-rfr     a13, f5
+rfr     a13, f5        <<<<
 ssai    17
-src     a14, a13, a13
+src     a14, a13, a13  <<<<
 ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
@@ -153,27 +153,27 @@ wfr     f7, a12
 ```
 Better:
 # R1(7) (w[7] = w[7] + (rotr32(w[8],7) ^ (rotr32(w[8],18) ^ (w[8] >> 3))) + (rotr32(w[5],17) ^ rotr32(w[5],19) ^ (w[5] >> 10)) + w[0] )
-rfr     a13, f8
+rfr     a13, f8        <<<<
 ssai    7
-src     a14, a13, a13
+src     a14, a13, a13  <<<<
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
-rfr     a12, f7         <<<< 
+rfr     a12, f7        <<<<
 xor     a13, a13, a15
-xor     a13, a13, a14   
-add     a12, a12, a13   <<<< 
-rfr     a13, f5          
+xor     a13, a13, a14
+add     a12, a12, a13  <<<<
+rfr     a13, f5
 ssai    17
-src     a14, a13, a13    
+src     a14, a13, a13
 ssai    19
 src     a15, a13, a13
 srli    a13, a13, 10
 xor     a13, a13, a15
+rfr     a15, f0        <<<<
 xor     a13, a13, a14
-rfr     a14, f0         <<<<
 add.n   a12, a12, a13
-add.n   a12, a12, a14   <<<<
+add.n   a12, a12, a15  <<<<
 wfr     f7, a12
 ```
 
