@@ -84,7 +84,7 @@ The compiler will create a literal in the literal pool and will use l32r instruc
 l32r    a4, L_0xab1c5ed5
 ```
 3) Use the 12-bit value of nativ movi instrution: 0xab1c5ed5 ist a 32-bit value that can be split into 10-bit, 11-bit and 11-bit value:
-0xab1c5ed5 = ( (0x558<<21) + (0x38b<<11) + (0x6d5) ) All in all you need two register to laod value.
+0xab1c5ed5 = ( (0x558<<21) + (0x38b<<11) + (0x6d5) ) All in all you need one  register to load value.
 ```
 # 0xab1c5ed5 = ( (0x558<<10+11) + (0x38b<<11) + (0x6d5) )
 movi    a2, 0x6d5        
