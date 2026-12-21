@@ -95,6 +95,16 @@ addi    a2, a2, 0x6d5
 ```
 The advantage of this 5 liner is that you do not wait for bus communication from memory. All instructions can run with 1 cycle each in pipeline and on qemu it is as fast as one l32r instruction
 
+4) Disabled on Lx6: Const16
+To load the 32-bit value 0x1234ABCD into register a2, you feed the upper 16 bits first, followed by the lower 16 bits:
+```
+const16 a2, 0x1234    # a2 becomes 0xXXXX1234 (upper 16 bits are previous lower bits)
+const16 a2, 0xABCD    # 0x1234 shifts left by 16 bits; a2 becomes 0x1234ABCD
+```
+Under the hood, the processor performs the following bitwise operation:
+AR[at] = (AR[at][15:0] << 16) | imm16
+While CONST16 is part of the broader Xtensa ISA, it is an optional configuration feature and is disabled on standard Espressif ESP32 (Xtensa LX6) chips.
+
 ## Rotate with the Funnel Shifter
 The Funnel Shifter is a 64-bit shift with 32-bit operands and results,
 The ESP32 LX6 can use its Funnel Shifter for rotation: The ssai instruction loads a value and the src instruction rotates. The trick is that the shift is done within a virtual 64-bit register:
