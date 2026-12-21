@@ -109,8 +109,60 @@ src     a13, a2, a2
 ## Or instead of mov
 The compiler uses often the ``or`` instruction to move values from one register to another. ``or a3, a4, a4`` instrad of ``mov a3, a4``.
 
-
-
-
+## Avoid rfr and use the value in next instruction
+Reading from rfr can cause a pipline stall if used in next line. Thus if you can, resort code.
+```
+Good:
+# R1(7) (w[7] = w[7] + w[0] + (RROT(w[8],7) ^ (RROT(w[8],18) ^ (w[8] >> 3))) + (RROT(w[5],17) ^ RROT(w[5],19) ^ (w[5] >> 10)))
+rfr     a12, f7
+rfr     a13, f0        <<<< 
+add.n   a12, a12, a13  <<<<
+rfr     a13, f8
+ssai    7
+src     a14, a13, a13
+ssai    18
+src     a15, a13, a13
+srli    a13, a13, 3
+xor     a13, a13, a15
+xor     a13, a13, a14
+add     a12, a12, a13
+rfr     a13, f5
+ssai    17
+src     a14, a13, a13
+ssai    19
+src     a15, a13, a13
+srli    a13, a13, 10
+xor     a13, a13, a15
+xor     a13, a13, a14
+add     a12, a12, a13
+wfr     f7, a12
+```
 
 ```
+Better:
+# R1(7) (w[7] = w[7] + (rotr32(w[8],7) ^ (rotr32(w[8],18) ^ (w[8] >> 3))) + (rotr32(w[5],17) ^ rotr32(w[5],19) ^ (w[5] >> 10)) + w[0] )
+rfr     a12, f7
+rfr     a13, f8
+ssai    7
+src     a14, a13, a13
+ssai    18
+src     a15, a13, a13
+srli    a13, a13, 3
+xor     a13, a13, a15
+xor     a13, a13, a14
+add     a12, a12, a13
+rfr     a13, f5
+ssai    17
+src     a14, a13, a13
+ssai    19
+src     a15, a13, a13
+srli    a13, a13, 10
+xor     a13, a13, a15
+xor     a13, a13, a14
+rfr     a14, f0        <<<<
+add.n   a12, a12, a13 
+add.n   a12, a12, a14  <<<<
+wfr     f7, a12
+```
+
+
