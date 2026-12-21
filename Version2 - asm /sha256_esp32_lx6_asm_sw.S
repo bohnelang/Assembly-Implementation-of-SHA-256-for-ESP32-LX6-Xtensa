@@ -1074,13 +1074,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 16 +-+-+-+
 # R1(0) (w[0] = w[0] + (rotr32(w[1],7) ^ (rotr32(w[1],18) ^ (w[1] >> 3))) + (rotr32(w[14],17) ^ rotr32(w[14],19) ^ (w[14] >> 10)) + w[9] )
-rfr     a12, f0
 rfr     a13, f1
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f0
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -1153,13 +1153,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 17 +-+-+-+
 # R1(1) (w[1] = w[1] + (rotr32(w[2],7) ^ (rotr32(w[2],18) ^ (w[2] >> 3))) + (rotr32(w[15],17) ^ rotr32(w[15],19) ^ (w[15] >> 10)) + w[10] )
-rfr     a12, f1
 rfr     a13, f2
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f1
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -1232,13 +1232,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 18 +-+-+-+
 # R1(2) (w[2] = w[2] + (rotr32(w[3],7) ^ (rotr32(w[3],18) ^ (w[3] >> 3))) + (rotr32(w[0],17) ^ rotr32(w[0],19) ^ (w[0] >> 10)) + w[11] )
-rfr     a12, f2
 rfr     a13, f3
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f2
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -1311,13 +1311,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 19 +-+-+-+
 # R1(3) (w[3] = w[3] + (rotr32(w[4],7) ^ (rotr32(w[4],18) ^ (w[4] >> 3))) + (rotr32(w[1],17) ^ rotr32(w[1],19) ^ (w[1] >> 10)) + w[12] )
-rfr     a12, f3
 rfr     a13, f4
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f3
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -1390,13 +1390,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 20 +-+-+-+
 # R1(4) (w[4] = w[4] + (rotr32(w[5],7) ^ (rotr32(w[5],18) ^ (w[5] >> 3))) + (rotr32(w[2],17) ^ rotr32(w[2],19) ^ (w[2] >> 10)) + w[13] )
-rfr     a12, f4
 rfr     a13, f5
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f4
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -1469,13 +1469,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 21 +-+-+-+
 # R1(5) (w[5] = w[5] + (rotr32(w[6],7) ^ (rotr32(w[6],18) ^ (w[6] >> 3))) + (rotr32(w[3],17) ^ rotr32(w[3],19) ^ (w[3] >> 10)) + w[14] )
-rfr     a12, f5
 rfr     a13, f6
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f5
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -1548,13 +1548,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 22 +-+-+-+
 # R1(6) (w[6] = w[6] + (rotr32(w[7],7) ^ (rotr32(w[7],18) ^ (w[7] >> 3))) + (rotr32(w[4],17) ^ rotr32(w[4],19) ^ (w[4] >> 10)) + w[15] )
-rfr     a12, f6
 rfr     a13, f7
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f6
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -1627,13 +1627,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 23 +-+-+-+
 # R1(7) (w[7] = w[7] + (rotr32(w[8],7) ^ (rotr32(w[8],18) ^ (w[8] >> 3))) + (rotr32(w[5],17) ^ rotr32(w[5],19) ^ (w[5] >> 10)) + w[0] )
-rfr     a12, f7
 rfr     a13, f8
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f7
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -1706,13 +1706,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 24 +-+-+-+
 # R1(8) (w[8] = w[8] + (rotr32(w[9],7) ^ (rotr32(w[9],18) ^ (w[9] >> 3))) + (rotr32(w[6],17) ^ rotr32(w[6],19) ^ (w[6] >> 10)) + w[1] )
-rfr     a12, f8
 rfr     a13, f9
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f8
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -1785,13 +1785,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 25 +-+-+-+
 # R1(9) (w[9] = w[9] + (rotr32(w[10],7) ^ (rotr32(w[10],18) ^ (w[10] >> 3))) + (rotr32(w[7],17) ^ rotr32(w[7],19) ^ (w[7] >> 10)) + w[2] )
-rfr     a12, f9
 rfr     a13, f10
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f9
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -1864,13 +1864,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 26 +-+-+-+
 # R1(10) (w[10] = w[10] + (rotr32(w[11],7) ^ (rotr32(w[11],18) ^ (w[11] >> 3))) + (rotr32(w[8],17) ^ rotr32(w[8],19) ^ (w[8] >> 10)) + w[3] )
-rfr     a12, f10
 rfr     a13, f11
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f10
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -1943,13 +1943,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 27 +-+-+-+
 # R1(11) (w[11] = w[11] + (rotr32(w[12],7) ^ (rotr32(w[12],18) ^ (w[12] >> 3))) + (rotr32(w[9],17) ^ rotr32(w[9],19) ^ (w[9] >> 10)) + w[4] )
-rfr     a12, f11
 rfr     a13, f12
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f11
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -2022,13 +2022,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 28 +-+-+-+
 # R1(12) (w[12] = w[12] + (rotr32(w[13],7) ^ (rotr32(w[13],18) ^ (w[13] >> 3))) + (rotr32(w[10],17) ^ rotr32(w[10],19) ^ (w[10] >> 10)) + w[5] )
-rfr     a12, f12
 rfr     a13, f13
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f12
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -2101,13 +2101,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 29 +-+-+-+
 # R1(13) (w[13] = w[13] + (rotr32(w[14],7) ^ (rotr32(w[14],18) ^ (w[14] >> 3))) + (rotr32(w[11],17) ^ rotr32(w[11],19) ^ (w[11] >> 10)) + w[6] )
-rfr     a12, f13
 rfr     a13, f14
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f13
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -2180,13 +2180,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 30 +-+-+-+
 # R1(14) (w[14] = w[14] + (rotr32(w[15],7) ^ (rotr32(w[15],18) ^ (w[15] >> 3))) + (rotr32(w[12],17) ^ rotr32(w[12],19) ^ (w[12] >> 10)) + w[7] )
-rfr     a12, f14
 rfr     a13, f15
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f14
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -2259,13 +2259,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 31 +-+-+-+
 # R1(15) (w[15] = w[15] + (rotr32(w[0],7) ^ (rotr32(w[0],18) ^ (w[0] >> 3))) + (rotr32(w[13],17) ^ rotr32(w[13],19) ^ (w[13] >> 10)) + w[8] )
-rfr     a12, f15
 rfr     a13, f0
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f15
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -2338,13 +2338,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 32 +-+-+-+
 # R1(0) (w[0] = w[0] + (rotr32(w[1],7) ^ (rotr32(w[1],18) ^ (w[1] >> 3))) + (rotr32(w[14],17) ^ rotr32(w[14],19) ^ (w[14] >> 10)) + w[9] )
-rfr     a12, f0
 rfr     a13, f1
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f0
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -2417,13 +2417,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 33 +-+-+-+
 # R1(1) (w[1] = w[1] + (rotr32(w[2],7) ^ (rotr32(w[2],18) ^ (w[2] >> 3))) + (rotr32(w[15],17) ^ rotr32(w[15],19) ^ (w[15] >> 10)) + w[10] )
-rfr     a12, f1
 rfr     a13, f2
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f1
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -2496,13 +2496,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 34 +-+-+-+
 # R1(2) (w[2] = w[2] + (rotr32(w[3],7) ^ (rotr32(w[3],18) ^ (w[3] >> 3))) + (rotr32(w[0],17) ^ rotr32(w[0],19) ^ (w[0] >> 10)) + w[11] )
-rfr     a12, f2
 rfr     a13, f3
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f2
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -2575,13 +2575,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 35 +-+-+-+
 # R1(3) (w[3] = w[3] + (rotr32(w[4],7) ^ (rotr32(w[4],18) ^ (w[4] >> 3))) + (rotr32(w[1],17) ^ rotr32(w[1],19) ^ (w[1] >> 10)) + w[12] )
-rfr     a12, f3
 rfr     a13, f4
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f3
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -2654,13 +2654,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 36 +-+-+-+
 # R1(4) (w[4] = w[4] + (rotr32(w[5],7) ^ (rotr32(w[5],18) ^ (w[5] >> 3))) + (rotr32(w[2],17) ^ rotr32(w[2],19) ^ (w[2] >> 10)) + w[13] )
-rfr     a12, f4
 rfr     a13, f5
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f4
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -2733,13 +2733,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 37 +-+-+-+
 # R1(5) (w[5] = w[5] + (rotr32(w[6],7) ^ (rotr32(w[6],18) ^ (w[6] >> 3))) + (rotr32(w[3],17) ^ rotr32(w[3],19) ^ (w[3] >> 10)) + w[14] )
-rfr     a12, f5
 rfr     a13, f6
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f5
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -2812,13 +2812,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 38 +-+-+-+
 # R1(6) (w[6] = w[6] + (rotr32(w[7],7) ^ (rotr32(w[7],18) ^ (w[7] >> 3))) + (rotr32(w[4],17) ^ rotr32(w[4],19) ^ (w[4] >> 10)) + w[15] )
-rfr     a12, f6
 rfr     a13, f7
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f6
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -2891,13 +2891,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 39 +-+-+-+
 # R1(7) (w[7] = w[7] + (rotr32(w[8],7) ^ (rotr32(w[8],18) ^ (w[8] >> 3))) + (rotr32(w[5],17) ^ rotr32(w[5],19) ^ (w[5] >> 10)) + w[0] )
-rfr     a12, f7
 rfr     a13, f8
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f7
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -2970,13 +2970,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 40 +-+-+-+
 # R1(8) (w[8] = w[8] + (rotr32(w[9],7) ^ (rotr32(w[9],18) ^ (w[9] >> 3))) + (rotr32(w[6],17) ^ rotr32(w[6],19) ^ (w[6] >> 10)) + w[1] )
-rfr     a12, f8
 rfr     a13, f9
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f8
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -3049,13 +3049,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 41 +-+-+-+
 # R1(9) (w[9] = w[9] + (rotr32(w[10],7) ^ (rotr32(w[10],18) ^ (w[10] >> 3))) + (rotr32(w[7],17) ^ rotr32(w[7],19) ^ (w[7] >> 10)) + w[2] )
-rfr     a12, f9
 rfr     a13, f10
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f9
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -3128,13 +3128,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 42 +-+-+-+
 # R1(10) (w[10] = w[10] + (rotr32(w[11],7) ^ (rotr32(w[11],18) ^ (w[11] >> 3))) + (rotr32(w[8],17) ^ rotr32(w[8],19) ^ (w[8] >> 10)) + w[3] )
-rfr     a12, f10
 rfr     a13, f11
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f10
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -3207,13 +3207,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 43 +-+-+-+
 # R1(11) (w[11] = w[11] + (rotr32(w[12],7) ^ (rotr32(w[12],18) ^ (w[12] >> 3))) + (rotr32(w[9],17) ^ rotr32(w[9],19) ^ (w[9] >> 10)) + w[4] )
-rfr     a12, f11
 rfr     a13, f12
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f11
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -3286,13 +3286,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 44 +-+-+-+
 # R1(12) (w[12] = w[12] + (rotr32(w[13],7) ^ (rotr32(w[13],18) ^ (w[13] >> 3))) + (rotr32(w[10],17) ^ rotr32(w[10],19) ^ (w[10] >> 10)) + w[5] )
-rfr     a12, f12
 rfr     a13, f13
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f12
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -3365,13 +3365,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 45 +-+-+-+
 # R1(13) (w[13] = w[13] + (rotr32(w[14],7) ^ (rotr32(w[14],18) ^ (w[14] >> 3))) + (rotr32(w[11],17) ^ rotr32(w[11],19) ^ (w[11] >> 10)) + w[6] )
-rfr     a12, f13
 rfr     a13, f14
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f13
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -3444,13 +3444,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 46 +-+-+-+
 # R1(14) (w[14] = w[14] + (rotr32(w[15],7) ^ (rotr32(w[15],18) ^ (w[15] >> 3))) + (rotr32(w[12],17) ^ rotr32(w[12],19) ^ (w[12] >> 10)) + w[7] )
-rfr     a12, f14
 rfr     a13, f15
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f14
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -3523,13 +3523,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 47 +-+-+-+
 # R1(15) (w[15] = w[15] + (rotr32(w[0],7) ^ (rotr32(w[0],18) ^ (w[0] >> 3))) + (rotr32(w[13],17) ^ rotr32(w[13],19) ^ (w[13] >> 10)) + w[8] )
-rfr     a12, f15
 rfr     a13, f0
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f15
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -3602,13 +3602,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 48 +-+-+-+
 # R1(0) (w[0] = w[0] + (rotr32(w[1],7) ^ (rotr32(w[1],18) ^ (w[1] >> 3))) + (rotr32(w[14],17) ^ rotr32(w[14],19) ^ (w[14] >> 10)) + w[9] )
-rfr     a12, f0
 rfr     a13, f1
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f0
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -3681,13 +3681,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 49 +-+-+-+
 # R1(1) (w[1] = w[1] + (rotr32(w[2],7) ^ (rotr32(w[2],18) ^ (w[2] >> 3))) + (rotr32(w[15],17) ^ rotr32(w[15],19) ^ (w[15] >> 10)) + w[10] )
-rfr     a12, f1
 rfr     a13, f2
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f1
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -3760,13 +3760,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 50 +-+-+-+
 # R1(2) (w[2] = w[2] + (rotr32(w[3],7) ^ (rotr32(w[3],18) ^ (w[3] >> 3))) + (rotr32(w[0],17) ^ rotr32(w[0],19) ^ (w[0] >> 10)) + w[11] )
-rfr     a12, f2
 rfr     a13, f3
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f2
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -3839,13 +3839,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 51 +-+-+-+
 # R1(3) (w[3] = w[3] + (rotr32(w[4],7) ^ (rotr32(w[4],18) ^ (w[4] >> 3))) + (rotr32(w[1],17) ^ rotr32(w[1],19) ^ (w[1] >> 10)) + w[12] )
-rfr     a12, f3
 rfr     a13, f4
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f3
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -3918,13 +3918,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 52 +-+-+-+
 # R1(4) (w[4] = w[4] + (rotr32(w[5],7) ^ (rotr32(w[5],18) ^ (w[5] >> 3))) + (rotr32(w[2],17) ^ rotr32(w[2],19) ^ (w[2] >> 10)) + w[13] )
-rfr     a12, f4
 rfr     a13, f5
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f4
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -3997,13 +3997,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 53 +-+-+-+
 # R1(5) (w[5] = w[5] + (rotr32(w[6],7) ^ (rotr32(w[6],18) ^ (w[6] >> 3))) + (rotr32(w[3],17) ^ rotr32(w[3],19) ^ (w[3] >> 10)) + w[14] )
-rfr     a12, f5
 rfr     a13, f6
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f5
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -4076,13 +4076,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 54 +-+-+-+
 # R1(6) (w[6] = w[6] + (rotr32(w[7],7) ^ (rotr32(w[7],18) ^ (w[7] >> 3))) + (rotr32(w[4],17) ^ rotr32(w[4],19) ^ (w[4] >> 10)) + w[15] )
-rfr     a12, f6
 rfr     a13, f7
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f6
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -4155,13 +4155,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 55 +-+-+-+
 # R1(7) (w[7] = w[7] + (rotr32(w[8],7) ^ (rotr32(w[8],18) ^ (w[8] >> 3))) + (rotr32(w[5],17) ^ rotr32(w[5],19) ^ (w[5] >> 10)) + w[0] )
-rfr     a12, f7
 rfr     a13, f8
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f7
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -4234,13 +4234,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 56 +-+-+-+
 # R1(8) (w[8] = w[8] + (rotr32(w[9],7) ^ (rotr32(w[9],18) ^ (w[9] >> 3))) + (rotr32(w[6],17) ^ rotr32(w[6],19) ^ (w[6] >> 10)) + w[1] )
-rfr     a12, f8
 rfr     a13, f9
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f8
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -4313,13 +4313,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 57 +-+-+-+
 # R1(9) (w[9] = w[9] + (rotr32(w[10],7) ^ (rotr32(w[10],18) ^ (w[10] >> 3))) + (rotr32(w[7],17) ^ rotr32(w[7],19) ^ (w[7] >> 10)) + w[2] )
-rfr     a12, f9
 rfr     a13, f10
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f9
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -4392,13 +4392,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 58 +-+-+-+
 # R1(10) (w[10] = w[10] + (rotr32(w[11],7) ^ (rotr32(w[11],18) ^ (w[11] >> 3))) + (rotr32(w[8],17) ^ rotr32(w[8],19) ^ (w[8] >> 10)) + w[3] )
-rfr     a12, f10
 rfr     a13, f11
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f10
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -4471,13 +4471,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 59 +-+-+-+
 # R1(11) (w[11] = w[11] + (rotr32(w[12],7) ^ (rotr32(w[12],18) ^ (w[12] >> 3))) + (rotr32(w[9],17) ^ rotr32(w[9],19) ^ (w[9] >> 10)) + w[4] )
-rfr     a12, f11
 rfr     a13, f12
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f11
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -4550,13 +4550,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 60 +-+-+-+
 # R1(12) (w[12] = w[12] + (rotr32(w[13],7) ^ (rotr32(w[13],18) ^ (w[13] >> 3))) + (rotr32(w[10],17) ^ rotr32(w[10],19) ^ (w[10] >> 10)) + w[5] )
-rfr     a12, f12
 rfr     a13, f13
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f12
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -4629,13 +4629,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 61 +-+-+-+
 # R1(13) (w[13] = w[13] + (rotr32(w[14],7) ^ (rotr32(w[14],18) ^ (w[14] >> 3))) + (rotr32(w[11],17) ^ rotr32(w[11],19) ^ (w[11] >> 10)) + w[6] )
-rfr     a12, f13
 rfr     a13, f14
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f13
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -4708,13 +4708,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 62 +-+-+-+
 # R1(14) (w[14] = w[14] + (rotr32(w[15],7) ^ (rotr32(w[15],18) ^ (w[15] >> 3))) + (rotr32(w[12],17) ^ rotr32(w[12],19) ^ (w[12] >> 10)) + w[7] )
-rfr     a12, f14
 rfr     a13, f15
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f14
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -4787,13 +4787,13 @@ add.n   a2, a10, a11
 
 # +-+-+-+ Round 63 +-+-+-+
 # R1(15) (w[15] = w[15] + (rotr32(w[0],7) ^ (rotr32(w[0],18) ^ (w[0] >> 3))) + (rotr32(w[13],17) ^ rotr32(w[13],19) ^ (w[13] >> 10)) + w[8] )
-rfr     a12, f15
 rfr     a13, f0
 ssai    7
 src     a14, a13, a13
 ssai    18
 src     a15, a13, a13
 srli    a13, a13, 3
+rfr     a12, f15
 xor     a13, a13, a15
 xor     a13, a13, a14
 add     a12, a12, a13
@@ -4889,16 +4889,3 @@ s32i.n  a10, a15, 24
 l32i.n  a10, a15, 28
 add     a10, a10, a9
 s32i.n  a10, a15, 28
-
-
-# Restore register A2 to A9 from stack
-l32i.n  a2,  a1, +XT_STK_A2
-l32i.n  a3,  a1, +XT_STK_A3
-l32i.n  a4,  a1, +XT_STK_A4
-l32i.n  a5,  a1, +XT_STK_A5
-l32i.n  a6,  a1, +XT_STK_A6
-l32i.n  a7,  a1, +XT_STK_A7
-l32i.n  a8,  a1, +XT_STK_A8
-l32i.n  a9,  a1, +XT_STK_A9
-
-retw.n
