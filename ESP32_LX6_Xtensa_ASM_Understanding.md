@@ -102,7 +102,7 @@ const16 a2, 0x1234    # a2 becomes 0xXXXX1234 (upper 16 bits are previous lower 
 const16 a2, 0xABCD    # 0x1234 shifts left by 16 bits; a2 becomes 0x1234ABCD
 ```
 Under the hood, the processor performs the following bitwise operation:
-AR[at] = (AR[at][15:0] << 16) | imm16
+``AR[at] = (AR[at][15:0] << 16) | imm16``
 While CONST16 is part of the broader Xtensa ISA, it is an optional configuration feature and is disabled on standard Espressif ESP32 (Xtensa LX6) chips.
 
 ## Rotate with the Funnel Shifter
