@@ -99,7 +99,7 @@ static void sha256_compress_ring_sub(uint32_t state[8], const unsigned char bloc
                     ((uint32_t)block[t * 4U + 2U] <<  8) |   \
                      (uint32_t)block[t * 4U + 3U];
         } else {
-            w[t & 15U] = w[t & 15U] +  w[(t -  7U) & 15U] + \
+            w[t & 15U] = w[t & 15U] +  w[(t - 7U) & 15U] + \
                 (sha256_rotr32(w[(t - 15U) & 15U],  7) ^ sha256_rotr32(w[(t - 15U) & 15U], 18) ^ (w[(t - 15U) & 15U] >> 3)) + \
                 (sha256_rotr32(w[(t -  2U) & 15U], 17) ^ sha256_rotr32(w[(t -  2U) & 15U], 19) ^ (w[(t -  2U) & 15U] >> 10));
         }
